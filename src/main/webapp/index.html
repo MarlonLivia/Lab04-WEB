@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>RegistrarCurso</title>
+</head>
+<body>
+<h2>Registrar Nuevo Curso</h2>
+<form action="curso" method="post">
+    Código: <input type="text" name="codigo" required maxlength="3"><br><br>
+    Nombre: <input type="text" name="nombre" required><br><br>
+    Créditos: <input type="number" name="credito" required><br><br>
+    <input type="submit" value="Guardar">
+</form>
+<br>
+<a href="curso?action=listar">Ver Cursos</a>
+</body>
+</html>
